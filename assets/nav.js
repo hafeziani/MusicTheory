@@ -28,7 +28,14 @@
   const brand = document.createElement("a");
   brand.className = "brand";
   brand.href = new URL("index.html", root).href;
-  brand.innerHTML = `<span class="logo"></span>Music Theory`;
+  brand.innerHTML =
+    `<svg class="logo" viewBox="0 0 64 64" aria-hidden="true">` +
+    `<circle cx="32" cy="32" r="32" fill="#FE2C59"/><g fill="#fff" transform="translate(32 32) scale(0.82) translate(-31.1 -31.15)">` +
+    `<polygon points="25,17 49,11 49,18 25,24"/><rect x="25" y="18" width="4" height="27"/>` +
+    `<rect x="45" y="12" width="4" height="27"/>` +
+    `<ellipse cx="21" cy="45" rx="8" ry="6" transform="rotate(-20 21 45)"/>` +
+    `<ellipse cx="41" cy="39" rx="8" ry="6" transform="rotate(-20 41 39)"/></g></svg>` +
+    `Music Theory`;
   nav.appendChild(brand);
 
   SECTIONS.forEach(s => {
